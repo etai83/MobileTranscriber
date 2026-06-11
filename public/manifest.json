@@ -1,0 +1,27 @@
+{
+  "short_name": "Transcribe",
+  "name": "Transcribe - Smart Voice Notes",
+  "description": "Voice-to-text recording, auto-categorized search, cloud synchronization, and Markdown export.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#041627",
+  "theme_color": "#041627",
+  "display": "standalone",
+  "orientation": "portrait"
+}
